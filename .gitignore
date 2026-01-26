@@ -1,0 +1,33 @@
+# Build directories
+Builds/
+*.o
+*.a
+*.lib
+*.dll
+*.exe
+*.so
+*.dylib
+
+# IDE/Editor
+.vs/
+.vscode/
+*.user
+*.sln.DotSettings
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+
+# JuceLibraryCode (generated)
+JuceLibraryCode/
+
+# macOS
+.AppleDouble
+.LSOverride
