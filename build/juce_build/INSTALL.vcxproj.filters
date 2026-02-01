@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\juce\JUCE\boblawslawblog\1073_pre_clean\build\CMakeFiles\ed1e5f3595ad5e074cecef31c840b662\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A330D249-7C54-3595-A057-3F2CC986230C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

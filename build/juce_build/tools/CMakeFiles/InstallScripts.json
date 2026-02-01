@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"F:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/tools/cmake_install.cmake",
+		"F:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/tools/modules/cmake_install.cmake",
+		"F:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/tools/extras/Build/cmake_install.cmake",
+		"F:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/tools/extras/Build/juceaide/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

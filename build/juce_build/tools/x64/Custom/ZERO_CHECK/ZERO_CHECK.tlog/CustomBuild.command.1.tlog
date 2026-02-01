@@ -1,0 +1,10 @@
+^F:\JUCE\JUCE\BOBLAWSLAWBLOG\1073_PRE_CLEAN\BUILD\JUCE_BUILD\TOOLS\CMAKEFILES\DC9850789F7B793C750C2B74F3A9BF91\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SF:/juce/JUCE -BF:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/tools --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file F:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/tools/JUCE.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

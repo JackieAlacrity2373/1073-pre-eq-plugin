@@ -1,0 +1,65 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"F:/juce/JUCE/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 160,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/JUCE-8.0.12",
+			"paths" : 
+			[
+				"F:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/JUCEConfigVersion.cmake",
+				"F:/juce/JUCE/boblawslawblog/1073_pre_clean/build/juce_build/JUCEConfig.cmake",
+				"F:/juce/JUCE/extras/Build/CMake/JUCECheckAtomic.cmake",
+				"F:/juce/JUCE/extras/Build/CMake/JUCEHelperTargets.cmake",
+				"F:/juce/JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+				"F:/juce/JUCE/extras/Build/CMake/JUCEUtils.cmake",
+				"F:/juce/JUCE/extras/Build/CMake/JuceLV2Defines.h.in",
+				"F:/juce/JUCE/extras/Build/CMake/LaunchScreen.storyboard",
+				"F:/juce/JUCE/extras/Build/CMake/PIPAudioProcessor.cpp.in",
+				"F:/juce/JUCE/extras/Build/CMake/PIPAudioProcessorWithARA.cpp.in",
+				"F:/juce/JUCE/extras/Build/CMake/PIPComponent.cpp.in",
+				"F:/juce/JUCE/extras/Build/CMake/PIPConsole.cpp.in",
+				"F:/juce/JUCE/extras/Build/CMake/RecentFilesMenuTemplate.nib",
+				"F:/juce/JUCE/extras/Build/CMake/UnityPluginGUIScript.cs.in",
+				"F:/juce/JUCE/extras/Build/CMake/checkBundleSigning.cmake",
+				"F:/juce/JUCE/extras/Build/CMake/copyDir.cmake",
+				"F:/juce/JUCE/extras/Build/CMake/juce_runtime_arch_detection.cpp",
+				"F:/juce/JUCE/extras/Build/CMake/juce_LinuxSubprocessHelper.cpp"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "juce_build",
+		"source" : "F:/juce/JUCE"
+	}
+}

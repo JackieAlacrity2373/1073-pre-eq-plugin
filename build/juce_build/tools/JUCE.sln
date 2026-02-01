@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CMakePredefinedTargets", "CMakePredefinedTargets", "{05ECFD21-475C-3DC6-AA37-6351B75F7AB1}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{917704DA-1221-3E18-B67B-48B9C860B69D}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D2184E1A-5B0A-313A-8F9A-6ED049D99080} = {D2184E1A-5B0A-313A-8F9A-6ED049D99080}
+		{F6CDEDAD-154D-369F-9655-A8DCD134C13E} = {F6CDEDAD-154D-369F-9655-A8DCD134C13E}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "INSTALL", "INSTALL.vcxproj", "{82493D59-481C-3CD0-8219-532351EDF4AA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{917704DA-1221-3E18-B67B-48B9C860B69D} = {917704DA-1221-3E18-B67B-48B9C860B69D}
+		{D2184E1A-5B0A-313A-8F9A-6ED049D99080} = {D2184E1A-5B0A-313A-8F9A-6ED049D99080}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{D2184E1A-5B0A-313A-8F9A-6ED049D99080}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "juceaide", "extras\Build\juceaide\juceaide.vcxproj", "{F6CDEDAD-154D-369F-9655-A8DCD134C13E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D2184E1A-5B0A-313A-8F9A-6ED049D99080} = {D2184E1A-5B0A-313A-8F9A-6ED049D99080}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Custom|x64 = Custom|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{917704DA-1221-3E18-B67B-48B9C860B69D}.Custom|x64.ActiveCfg = Custom|x64
+		{917704DA-1221-3E18-B67B-48B9C860B69D}.Custom|x64.Build.0 = Custom|x64
+		{82493D59-481C-3CD0-8219-532351EDF4AA}.Custom|x64.ActiveCfg = Custom|x64
+		{D2184E1A-5B0A-313A-8F9A-6ED049D99080}.Custom|x64.ActiveCfg = Custom|x64
+		{D2184E1A-5B0A-313A-8F9A-6ED049D99080}.Custom|x64.Build.0 = Custom|x64
+		{F6CDEDAD-154D-369F-9655-A8DCD134C13E}.Custom|x64.ActiveCfg = Custom|x64
+		{F6CDEDAD-154D-369F-9655-A8DCD134C13E}.Custom|x64.Build.0 = Custom|x64
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{917704DA-1221-3E18-B67B-48B9C860B69D} = {05ECFD21-475C-3DC6-AA37-6351B75F7AB1}
+		{82493D59-481C-3CD0-8219-532351EDF4AA} = {05ECFD21-475C-3DC6-AA37-6351B75F7AB1}
+		{D2184E1A-5B0A-313A-8F9A-6ED049D99080} = {05ECFD21-475C-3DC6-AA37-6351B75F7AB1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A102A0F0-A9DE-3AF3-8C3A-69355E9B8A20}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

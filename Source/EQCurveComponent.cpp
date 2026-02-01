@@ -26,6 +26,10 @@ EQCurveComponent::EQCurveComponent(NewProjectAudioProcessor& processor)
         { "HIGH_FREQ", "HIGH_GAIN", "HIGH_Q", "High", juce::Colour(0xff386cb0), -16.0f, 16.0f }
     };
 
+    // Pick up any persisted colours from processor defaults
+    eqCurveColour = audioProcessor.getEqCurveColour();
+    freqLineColour = audioProcessor.getFreqLineColour();
+
     for (auto& band : bands)
     {
         audioProcessor.apvts.addParameterListener(band.freqId, this);
@@ -33,8 +37,8 @@ EQCurveComponent::EQCurveComponent(NewProjectAudioProcessor& processor)
         audioProcessor.apvts.addParameterListener(band.qId, this);
     }
 
-    // Start timer for live spectrum updates (10 fps for better performance)
-    startTimerHz(10);
+    // Start timer for live spectrum updates (5 fps for lower CPU load)
+    startTimerHz(5);
 }
 
 EQCurveComponent::~EQCurveComponent()
@@ -169,7 +173,7 @@ void EQCurveComponent::paint(juce::Graphics& g)
     }
     spectrumPath.lineTo((float)bounds.getRight(), (float)bounds.getBottom());
     spectrumPath.closeSubPath();
-    g.setColour(juce::Colour(0xff3399ff));
+    g.setColour(freqLineColour);
     g.setOpacity(0.3f);
     g.fillPath(spectrumPath);
     g.setOpacity(0.6f);
@@ -188,7 +192,7 @@ void EQCurveComponent::paint(juce::Graphics& g)
         if (firstPoint) { curvePath.startNewSubPath((float)x, (float)y); firstPoint = false; }
         else           { curvePath.lineTo((float)x, (float)y); }
     }
-    g.setColour(juce::Colour(0xff00ff00));
+    g.setColour(eqCurveColour);
     g.setOpacity(1.0f);
     g.strokePath(curvePath, juce::PathStrokeType(2.5f, juce::PathStrokeType::curved));
 

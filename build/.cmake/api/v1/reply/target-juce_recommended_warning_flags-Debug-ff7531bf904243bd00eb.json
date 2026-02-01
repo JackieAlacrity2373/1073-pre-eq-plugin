@@ -1,0 +1,64 @@
+{
+	"abstract" : true,
+	"backtrace" : 5,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include"
+		],
+		"files" : 
+		[
+			"F:/juce/JUCE/extras/Build/CMake/JUCEHelperTargets.cmake",
+			"F:/juce/JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"F:/juce/JUCE/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 50,
+				"parent" : 0
+			},
+			{
+				"file" : 1,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 56,
+				"parent" : 2
+			},
+			{
+				"file" : 0,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 33,
+				"parent" : 4
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "juce_recommended_warning_flags::@88665d6c628472e8064b",
+	"name" : "juce_recommended_warning_flags",
+	"paths" : 
+	{
+		"build" : "juce_build",
+		"source" : "F:/juce/JUCE"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

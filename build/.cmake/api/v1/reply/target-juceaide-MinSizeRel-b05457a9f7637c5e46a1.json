@@ -1,0 +1,49 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "juce_build/tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide.exe"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable"
+		],
+		"files" : 
+		[
+			"F:/juce/JUCE/extras/Build/juceaide/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 165,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "juceaide::@46b3319b3248d66eea54",
+	"imported" : true,
+	"name" : "juceaide",
+	"nameOnDisk" : "juceaide.exe",
+	"paths" : 
+	{
+		"build" : "juce_build/extras/Build/juceaide",
+		"source" : "F:/juce/JUCE/extras/Build/juceaide"
+	},
+	"sources" : [],
+	"type" : "EXECUTABLE"
+}

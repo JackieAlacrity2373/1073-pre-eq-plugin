@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\juce\JUCE\boblawslawblog\1073_pre_clean\build\CMakeFiles\f2aff9f5eb7fdc8cedd246a85f9ee12b\1073_pre_resources.rc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\juce\JUCE\boblawslawblog\1073_pre_clean\1073_pre__art referemce only\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="F:\juce\JUCE\boblawslawblog\1073_pre_clean\build\1073_pre_artefacts\JuceLibraryCode\1073_pre_resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A330D249-7C54-3595-A057-3F2CC986230C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FA6A4899-05D2-3D9D-A5DA-DB8E2FAD73E8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
