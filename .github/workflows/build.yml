@@ -1,0 +1,29 @@
+name: Build Plugin
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+      with:
+        submodules: recursive
+    
+    - name: Setup MSBuild
+      uses: microsoft/setup-msbuild@v1.1
+    
+    - name: Build Release
+      run: |
+        msbuild Builds/VisualStudio2022/1073_pre.sln /p:Configuration=Release /p:Platform=x64
+      
+    - name: Upload Artifacts
+      uses: actions/upload-artifact@v3
+      with:
+        name: 1073-pre-vst3-windows
+        path: Builds/VisualStudio2022/x64/Release/VST3/*.vst3
