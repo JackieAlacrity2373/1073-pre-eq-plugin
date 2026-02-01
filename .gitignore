@@ -1,29 +1,18 @@
-# Build directories and outputs
+# Build directories
 Builds/
-build/
-cmake-build-*/
 *.o
-*.obj
 *.a
 *.lib
 *.dll
 *.exe
 *.so
 *.dylib
-*.vst3
-*.vst
-*.component
-*.aaxplugin
 
 # IDE/Editor
 .vs/
 .vscode/
-.idea/
 *.user
-*.userosscache
-*.sln.docstates
 *.sln.DotSettings
-*.suo
 *.swp
 *.swo
 *~
@@ -31,42 +20,17 @@ cmake-build-*/
 # OS
 .DS_Store
 Thumbs.db
-Desktop.ini
 
 # Backup files
 *.bak
 *.tmp
-*.log
 
 # Reference images (not tracked)
 reference images/
 
 # JuceLibraryCode (generated)
 JuceLibraryCode/
-# Keep the folder but ignore generated files
-!JuceLibraryCode/.gitkeep
-
-# Python virtual environment
-.venv/
-venv/
-__pycache__/
-*.pyc
 
 # macOS
 .AppleDouble
 .LSOverride
-._*
-
-# Windows image file caches
-ehthumbs.db
-ehthumbs_vista.db
-
-# CMake
-CMakeCache.txt
-CMakeFiles/
-cmake_install.cmake
-*.cmake
-!CMakeLists.txt
-
-# Art reference folder (appears to be separate project)
-1073_pre__art referemce only/
