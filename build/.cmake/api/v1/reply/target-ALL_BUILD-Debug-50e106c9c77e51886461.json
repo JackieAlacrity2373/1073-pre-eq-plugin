@@ -1,0 +1,75 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "1073_pre_rc_lib::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre_VST3::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre_Standalone::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre_vst3_helper::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "CMakePredefinedTargets"
+	},
+	"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"orderDependencies" : 
+	[
+		{
+			"id" : "1073_pre_rc_lib::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre_VST3::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre_Standalone::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "1073_pre_vst3_helper::@6890427a1f51a3e7e1df"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}
