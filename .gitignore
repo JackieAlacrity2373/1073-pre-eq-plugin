@@ -1,5 +1,6 @@
 # Build directories
 Builds/
+build/
 *.o
 *.a
 *.lib
@@ -7,6 +8,8 @@ Builds/
 *.exe
 *.so
 *.dylib
+*.ilk
+*.pdb
 
 # IDE/Editor
 .vs/
