@@ -11,6 +11,7 @@
 #include <JuceHeader.h>
 #include "PluginProcessor.h"
 #include "EQCurveComponent.h"
+#include "RotaryKnobComponent.h"
 
 //==============================================================================
 /**
@@ -31,23 +32,43 @@ private:
     NewProjectAudioProcessor& audioProcessor;
 
     // --- Input Stage ---
-    juce::Slider gainSlider;
-    std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> gainAttachment;
+    std::unique_ptr<RotaryKnobComponent> gainKnob;
 
     // --- Band Gains ---
-    juce::Slider lowGainSlider;
-    juce::Slider midGainSlider;
-    juce::Slider highGainSlider;
-    std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> lowGainAttachment;
-    std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> midGainAttachment;
-    std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> highGainAttachment;
+    std::unique_ptr<RotaryKnobComponent> lowGainKnob;
+    std::unique_ptr<RotaryKnobComponent> midGainKnob;
+    std::unique_ptr<RotaryKnobComponent> highGainKnob;
 
     // --- Output ---
-    juce::Slider outputSlider;
-    std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> outputAttachment;
+    std::unique_ptr<RotaryKnobComponent> outputKnob;
+
+    // Settings UI - per-knob tint colors
+    std::unique_ptr<juce::TextButton> settingsButton;
+    std::unique_ptr<juce::TextButton> audioSettingsButton;
+    std::unique_ptr<juce::TextButton> testToneButton;
+    juce::Colour gainTint { juce::Colours::transparentBlack };
+    juce::Colour lowGainTint { juce::Colours::transparentBlack };
+    juce::Colour midGainTint { juce::Colours::transparentBlack };
+    juce::Colour highGainTint { juce::Colours::transparentBlack };
+    juce::Colour outputTint { juce::Colours::transparentBlack };
+    bool tooltipsEnabled { true };
+    void applyTintToKnobs();
+    void updateTooltips();
 
     // --- EQ Curve Visualizer (draggable handles for Low/Mid/High) ---
     std::unique_ptr<EQCurveComponent> eqCurve;
+    
+    // --- Knob Spritesheet Image ---
+    juce::Image knobSpritesheet;
+    
+    // Parameter bindings (defined as forward class to avoid circular includes)
+    std::unique_ptr<class RotaryKnobAttachment> gainKnobAttachment;
+    std::unique_ptr<class RotaryKnobAttachment> lowGainKnobAttachment;
+    std::unique_ptr<class RotaryKnobAttachment> midGainKnobAttachment;
+    std::unique_ptr<class RotaryKnobAttachment> highGainKnobAttachment;
+    std::unique_ptr<class RotaryKnobAttachment> outputKnobAttachment;
+
+    juce::TooltipWindow tooltipWindow { this, 2000 }; // 2s tooltip delay
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (NewProjectAudioProcessorEditor)
 };

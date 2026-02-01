@@ -25,6 +25,9 @@ Thumbs.db
 *.bak
 *.tmp
 
+# Reference images (not tracked)
+reference images/
+
 # JuceLibraryCode (generated)
 JuceLibraryCode/
 

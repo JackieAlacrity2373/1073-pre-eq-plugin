@@ -32,8 +32,15 @@ public:
     bool keyPressed(const juce::KeyPress& key) override;
     void mouseWheelMove(const juce::MouseEvent& event, const juce::MouseWheelDetails& wheel) override;
 
+    void setEQCurveColour(juce::Colour c) { eqCurveColour = c; repaint(); }
+    void setFrequencyLineColour(juce::Colour c) { freqLineColour = c; repaint(); }
+    juce::Colour getEQCurveColour() const { return eqCurveColour; }
+    juce::Colour getFrequencyLineColour() const { return freqLineColour; }
+
 private:
     NewProjectAudioProcessor& audioProcessor;
+    juce::Colour eqCurveColour { juce::Colour(0xff00ff00) };
+    juce::Colour freqLineColour { juce::Colour(0xff3399ff) };
     
     // Calculate magnitude response at a given frequency
     float calculateMagnitude(float frequency) const;
